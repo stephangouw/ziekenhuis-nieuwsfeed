@@ -2229,3 +2229,11 @@ ModuleNotFoundError: No module named 'dotenv'
 2026-12-02 03:59:41,340 - INFO - 📤 Exporting database to data.json...
 2026-12-02 03:59:41,341 - ERROR - Failed to export: no such table: articles
 2026-12-02 03:59:41,341 - INFO - === ✨ FULL SYNC COMPLETED SUCCESSFULLY ===
+2026-12-03 08:25:22,618 - INFO - === 🔄 STARTING FULL SYNC && AI UPDATE ===
+2026-12-03 08:25:22,618 - INFO - STARTING: /home/runner/work/ziekenhuis-nieuwsfeed/ziekenhuis-nieuwsfeed/execution/advanced_crawler.py
+2026-12-03 08:39:40,918 - INFO - FINISHED: /home/runner/work/ziekenhuis-nieuwsfeed/ziekenhuis-nieuwsfeed/execution/advanced_crawler.py
+2026-12-03 08:39:40,918 - INFO - STARTING: /home/runner/work/ziekenhuis-nieuwsfeed/ziekenhuis-nieuwsfeed/execution/ai_processor.py
+2026-12-03 08:39:41,474 - INFO - FINISHED: /home/runner/work/ziekenhuis-nieuwsfeed/ziekenhuis-nieuwsfeed/execution/ai_processor.py
+2026-12-03 08:39:41,474 - INFO - 📤 Exporting database to data.json...
+2026-12-03 08:39:41,475 - ERROR - Failed to export: no such table: articles
+2026-12-03 08:39:41,475 - INFO - === ✨ FULL SYNC COMPLETED SUCCESSFULLY ===
